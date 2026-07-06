@@ -28,7 +28,7 @@ const { get } = require('https')
 const app = express()
 app.use(express.json())
 app.use(cors({
-    origin: ['http://127.0.0.1:5500', 'localhost::4200'],
+    origin: ['http://127.0.0.1:5500', 'localhost::4200','https://test-navy-iota-28.vercel.app'],
     methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE']
 }))
 
